@@ -1,0 +1,16 @@
+# OpenAI API Configuration for Ultra-Fast 256D Embeddings
+# Copy this file to .env and add your actual API key
+
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Instructions:
+# 1. Get your API key from: https://platform.openai.com/api-keys
+# 2. Copy this file: cp env_template.txt .env
+# 3. Replace 'your_openai_api_key_here' with your actual key
+# 4. Keep .env file secure and never commit it to version control
+
+# Model Information:
+# - Model: text-embedding-3-small
+# - Dimensions: 256 (ultra-fast configuration)
+# - Cost: $0.00002 per 1K tokens (5x cheaper than ada-002)
+# - Speed: Fastest OpenAI embedding model

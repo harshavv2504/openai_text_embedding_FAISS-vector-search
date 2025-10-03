@@ -1,0 +1,10 @@
+# OpenAI FAISS Bundle Requirements
+# Essential packages for OpenAI embedding models with FAISS
+
+openai
+faiss-cpu
+numpy
+tqdm
+python-dotenv
+
+# No PyTorch needed - OpenAI uses API calls

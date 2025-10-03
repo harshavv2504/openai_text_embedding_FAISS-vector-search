@@ -1,0 +1,43 @@
+# OpenAI FAISS Bundle - Generated Files
+# Ignore model files, cache, and temporary files
+
+# Generated models and indexes
+models/
+*.faiss
+*.pkl
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables (CRITICAL - contains API keys)
+.env
+.env.local
+.env.production
+.env.staging
+
+# API keys and secrets
+api_keys.txt
+secrets.txt

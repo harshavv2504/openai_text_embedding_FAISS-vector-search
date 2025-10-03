@@ -1,0 +1,128 @@
+Q: What Makes IndiVillage Stand Out?
+A: IndiVillage is unique because it blends high-quality data services with a strong social impact model, empowering rural communities while delivering top-tier data solutions for AI, e-commerce, and more.
+
+Q: Who are IndiVillage's main competitors?
+A: Honestly? No one does it quite like us. Sure, there are other data vendors — but they don't pair global delivery standards with grassroots impact. IndiVillage isn't just a service provider; we're rewriting the playbook on what responsible tech looks like.
+
+Q: What makes IndiVillage stand out in the tech industry?
+A: Most companies chase margins — we chase meaning. IndiVillage fuels global AI with precision while transforming rural communities. It's not just tech for good — it's tech that does good.
+
+Q: Why choose IndiVillage over other data vendors?
+A: Because you're not just outsourcing — you're partnering with purpose. IndiVillage offers top-tier quality, cost efficiency, and a social return on every rupee.
+
+Q: Why choose IndiVillage over other data vendors?
+A: Because this isn't just outsourcing — it's outsourcing with purpose. With IndiVillage, you get top-tier data services and a social return on every rupee. It's smart business that actually makes a difference.
+
+Q: Is IndiVillage just a service provider?
+A: Not at all — IndiVillage is a movement, reshaping how the tech world looks at rural talent and ethical sourcing.
+
+Q: Is IndiVillage just a service provider?
+A: Not even close. IndiVillage is a movement — flipping the script on how the tech world taps into rural talent. We're not here to compete; we're here to redefine the game.
+
+Q: Is IndiVillage scalable for global projects?
+A: 100%. We're built for scale. From Fortune 500s to fast-growing startups, we deliver global results without losing the heart and hustle that set us apart.
+
+Q: Do you compromise quality for impact?
+A: Not a chance. Quality is our baseline — backed by ISO 27001 and SOC 2 compliance. The impact? That's the bonus you didn't know you needed. With us, it's always enterprise-grade and ethics-first.
+
+Q: Why do global companies trust IndiVillage?
+A: Because we don't just deliver — we deliver with heart, skill, and precision. IndiVillage isn't just another vendor; we're trusted impact partners who drive results that matter, both in business and in communities.
+
+Q: How would you describe IndiVillage in one line?
+A: IndiVillage is where cutting-edge data services meet meaningful social impact, setting a standard with no comparison in the industry.
+
+Q: What are the key focus areas of the IndiVillage Foundation?
+A: The IndiVillage Foundation focuses on: Education: Early childhood education and STEM programs for girls. Livelihoods: Skill development and employability initiatives for youth. Healthcare: Providing essential health services in rural communities. Gender Equality: Empowering women through mentorship and leadership opportunities.
+
+Q: How does the Foundation promote digital literacy and technology access?
+A: We're closing the digital divide by launching digital literacy programs and tech hubs in rural areas, giving youth the skills and tools they need to thrive in the digital world.
+
+Q: Has IndiVillage received any notable recognitions?
+A: Absolutely. IndiVillage has earned major accolades for its commitment to ethical sourcing, including the 2021 Global Impact Sourcing Provider Award from IAOP and the Rockefeller Foundation.
+
+Q: What services does IndiVillage offer?
+A: IndiVillage offers comprehensive AI training data services including Natural Language Processing (text classification, entity recognition, sentiment analysis), Computer Vision (image classification, object detection, video labeling), Audio Annotation & Transcription (voice data processing for speech AI), E-commerce Support (product categorization, catalog enrichment), and Data Entry & Processing (scalable back-office support).
+
+Q: Who is the CEO of IndiVillage?
+A: Manju Kesani is the CEO of IndiVillage. He is a telecom and consulting veteran with global experience.
+
+Q: Who founded IndiVillage?
+A: IndiVillage was founded in 2009 by Ravi Machani, a visionary entrepreneur and impact sourcing pioneer.
+
+Q: Where is IndiVillage headquartered?
+A: IndiVillage is headquartered in Bangalore, India.
+
+Q: Where are IndiVillage's delivery centers located?
+A: IndiVillage has delivery centers in Yemmiganur, Andhra Pradesh and Raichur, Karnataka.
+
+Q: What industries does IndiVillage serve?
+A: IndiVillage serves Healthcare (medical image annotation, clinical text processing), Agriculture (precision farming, crop monitoring), Manufacturing (visual QA, defect detection), Retail & E-commerce (product data management, customer feedback analysis), and Technology & AI (training data for speech, vision, and NLP systems).
+
+Q: What is IndiVillage's workforce capacity?
+A: IndiVillage has a core team of 500-1,000+ people with a scalable model for flexible resourcing for high-volume, complex projects.
+
+Q: What security and compliance standards does IndiVillage follow?
+A: IndiVillage is ISO 27001 certified for information security management systems, SOC 2 Type II compliant for security, availability, and confidentiality controls, and follows data privacy and security protocols including GDPR compliance.
+
+Q: How can I contact IndiVillage?
+A: You can contact IndiVillage through their website at www.indivillage.com or email them at contact@indivillage.com. To partner, visit the website and fill out the contact form.
+
+Q: Who is on IndiVillage's leadership team?
+A: The leadership team includes Ravi Machani (Founder), Manju Kesani (CEO), Laurynas Barauskas (COO), Evan Goldsmith (VP, Strategic Partnerships), Priyanka Malhotra (Chief of Staff), Chirasmita Amin (Head of Strategy & Partnerships), Katja Gosavi (Head of Marketing), Aarohi Shah (Head of Growth), and Shreya Sinha (Head of Impact).
+
+Q: Who is on the Board of Directors?
+A: The Board of Directors includes Ravi Ramesh Machani (Managing Director), Ramesh Ramanna Machani (Director), and Ajith Mathew George (Director).
+
+Q: What file formats does IndiVillage support?
+A: IndiVillage supports various file formats including images (JPG, PNG, TIFF), documents (PDF, DOC), audio (WAV, MP3), video (MP4, AVI), and structured data (JSON, CSV, XML).
+
+Q: What technology stack does IndiVillage use?
+A: IndiVillage uses Python, R, SQL, Apache Spark, Hadoop for data processing; TensorFlow, PyTorch, Scikit-learn, OpenCV, NLTK, spaCy for AI/ML frameworks; AWS, Google Cloud, Microsoft Azure for cloud platforms; and Labelbox, Supervisely, CVAT, Prodigy for annotation tools.
+
+Q: What is IndiVillage's mission?
+A: IndiVillage's mission is aligned with the UN Sustainable Development Goals (SDGs) and focuses on empowering rural communities in India through education, healthcare, digital literacy, and gender equality initiatives.
+
+Q: What makes IndiVillage different from other data annotation companies?
+A: IndiVillage combines enterprise-grade data services with social impact, creating sustainable employment in rural India while delivering high-quality AI training data. They don't compromise quality for impact - quality is their baseline backed by ISO 27001 and SOC 2 compliance.
+
+Q: Can IndiVillage handle large-scale projects?
+A: Yes, IndiVillage is built for scale and has worked with Fortune 500 companies and leading AI startups. They offer flexible engagement models with 24/7 support and dedicated project managers for every engagement.
+
+Q: What quality assurance measures does IndiVillage have?
+A: IndiVillage has automated testing, inter-annotator agreement metrics, continuous monitoring, regular security audits, penetration testing, secure data transmission and storage with encryption, and background checks for all team members.
+
+Q: What is the IndiVillage Foundation?
+A: The IndiVillage Foundation is the social impact arm that focuses on empowering rural communities through education (early childhood education and STEM programs for girls), livelihoods (skill development and employability initiatives for youth), healthcare (essential health services in rural communities), and gender equality (empowering women through mentorship and leadership opportunities).
+
+Q: How does IndiVillage promote gender equality?
+A: IndiVillage promotes gender equality by empowering women through mentorship and leadership opportunities, focusing on STEM programs for girls, and creating sustainable employment opportunities for women in rural communities.
+
+Q: What is IndiVillage's approach to pricing?
+A: IndiVillage offers transparent pricing with no hidden costs and flexible payment terms, providing cost-efficient solutions while maintaining enterprise-grade quality.
+
+Q: What specific AI applications does IndiVillage support?
+A: IndiVillage supports speech recognition systems like Siri and Alexa, call center analytics, autonomous vehicle development, robotics and IoT applications, medical diagnostic AI systems, precision farming, manufacturing quality control, and e-commerce recommendation systems.
+
+Q: How does IndiVillage ensure data privacy?
+A: IndiVillage ensures data privacy through GDPR compliance, secure data transmission and storage with encryption, data retention and deletion policies, confidentiality agreements for all team members, and regular security audits.
+
+Q: What makes IndiVillage's approach to rural employment unique?
+A: IndiVillage creates sustainable employment in rural India, especially for women and youth, while delivering global-quality data services. They're not just providing jobs but building skills and transforming communities.
+
+Q: How does IndiVillage support digital literacy?
+A: IndiVillage supports digital literacy by launching digital literacy programs and tech hubs in rural areas, giving youth the skills and tools they need to thrive in the digital world.
+
+Q: What are some examples of IndiVillage's client collaborations?
+A: Notable client collaborations include Swiggy (voice annotation for speech recognition systems), HealthifyMe (data processing for fitness AI), Inkers Technology (thermal image analysis for machine vision), and Mercato (product data annotation for catalog scaling).
+
+Q: How does IndiVillage handle project management?
+A: IndiVillage uses agile methodologies with dedicated project managers and quality assurance teams for every engagement, supported by Jira, Confluence, and Slack integration.
+
+Q: What is IndiVillage's commitment to social responsibility?
+A: IndiVillage is committed to social responsibility through their Foundation's work in education, healthcare, and community development, while maintaining ethical sourcing practices and creating meaningful impact in rural communities.
+
+Q: How does IndiVillage ensure quality in their data annotation services?
+A: IndiVillage ensures quality through automated testing, inter-annotator agreement metrics, continuous monitoring, dedicated quality assurance teams, and enterprise-grade processes backed by ISO 27001 and SOC 2 compliance.
+
+Q: What is IndiVillage's vision for the future?
+A: IndiVillage's vision is to continue reshaping how the tech world looks at rural talent and ethical sourcing, setting a standard with no comparison in the industry while delivering cutting-edge data services with meaningful social impact.

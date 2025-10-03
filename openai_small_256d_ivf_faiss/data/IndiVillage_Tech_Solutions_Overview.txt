@@ -1,0 +1,150 @@
+IndiVillage Tech Solutions – Company Overview
+#Where world-class data services meet world-changing impact.
+
+Who We Are:
+
+	IndiVillage is a social enterprise headquartered in Bangalore, India, specializing in high-quality data services for AI and machine learning. Founded in 2009 by Ravi Machani, IndiVillage uniquely blends technical excellence with deep social impact by creating sustainable employment in rural India, especially for women and youth.
+
+ Key Services and Capabilities:
+
+IndiVillage helps organizations process and structure unstructured data through comprehensive AI training data services:
+
+	Natural Language Processing (NLP) - Text classification for documents and emails, entity recognition to identify people and organizations, sentiment analysis for customer feedback and social media monitoring, language translation support, chatbot training data creation
+	Computer Vision - Image classification for product catalogs and medical imaging, object detection for autonomous vehicles and security systems, video labeling for content moderation and analysis, facial recognition datasets, quality control for manufacturing
+	Audio Annotation & Transcription - Voice data processing for speech AI systems like Siri and Alexa, call center analytics, podcast transcription, music tagging and classification, speaker identification for security applications
+	E-commerce Support - Product categorization for online marketplaces, catalog enrichment with missing attributes, content moderation for user-generated content, price comparison data, inventory management support
+	Data Entry & Processing - Scalable back-office support for structured data workflows, form processing, document digitization, data cleaning and validation, database management
+
+	These services enable businesses to efficiently process and organize unstructured data for AI and machine learning models. IndiVillage supports various file formats including images (JPG, PNG, TIFF), documents (PDF, DOC), audio (WAV, MP3), video (MP4, AVI), and structured data (JSON, CSV, XML).
+
+ Where We Operate:
+
+	HQ: Bangalore, India
+	Delivery Centers: Yemmiganur, Andhra Pradesh & Raichur, Karnataka
+
+ Social Impact – Powered by IndiVillage Foundation:
+
+	A portion of IndiVillage’s profits is reinvested into local development through the IndiVillage Foundation, focusing on:
+
+	Education – Early childhood programs, STEM for girls
+	Livelihoods – Skill development and employment training
+	Gender Equality – Leadership and mentorship programs for women
+	Healthcare – Access to rural health support
+	Digital Literacy – Tech hubs and digital education in underserved areas
+
+	IndiVillage’s mission is aligned with the UN Sustainable Development Goals (SDGs).
+
+ Industries We Serve:
+
+	Healthcare – Annotating medical images including X-rays, MRIs, and CT scans for diagnostic AI systems, processing clinical text and patient records, supporting telemedicine applications, drug discovery data processing, medical device testing and validation
+	Agriculture – Precision farming through data-driven insights, crop monitoring and yield prediction, soil analysis and weather pattern recognition, livestock health monitoring, agricultural drone data processing
+	Manufacturing – Visual quality assurance for production lines, defect detection in manufactured goods, supply chain optimization, predictive maintenance data analysis, safety monitoring systems
+	Retail & E-commerce – Product data management and customer feedback analysis, inventory optimization, customer behavior analysis, recommendation system training data, fraud detection and prevention
+	Technology & AI – Training data for speech recognition systems, computer vision applications, natural language processing models, autonomous vehicle development, robotics and IoT applications
+
+ Workforce & Delivery Capacity:
+
+	Core Team: 500–1,000+
+	Scalable Model: Flexible resourcing for high-volume, complex projects
+	Security & Compliance: ISO 27001, GDPR-ready, SOC Type II aligned
+	Focus: Empowering rural communities in India
+
+ Client Collaborations (Select Examples):
+
+	While many client relationships remain confidential due to NDAs, IndiVillage partners with Fortune 500 companies, leading AI startups, and major e-commerce platforms. Notable successful collaborations include:
+
+	- Swiggy – Voice annotation for speech recognition systems
+	- HealthifyMe – Data processing for fitness AI
+	- Inkers Technology – Thermal image analysis for machine vision
+	- Mercato – Product data annotation for catalog scaling
+
+ Contact Information:
+
+ Website: www.indivillage.com
+ Email: contact@indivillage.com
+ To partner, visit the website and fill out the contact form.
+
+ Leadership Team:
+
+	Ravi Machani – Founder
+	Visionary entrepreneur and impact sourcing pioneer.
+
+	Manju Kesani – CEO
+	Telecom and consulting veteran with global experience.
+
+	Laurynas Barauskas – COO
+	Driving operational excellence and scalability.
+
+	Evan Goldsmith – VP, Strategic Partnerships
+	Expanding global client and impact sourcing relationships.
+
+	Priyanka Malhotra – Chief of Staff
+	Enabling alignment across business units.
+
+	Chirasmita Amin – Head of Strategy & Partnerships
+	Spearheading strategic growth and key initiatives.
+
+	Katja Gosavi – Head of Marketing
+	Leading brand positioning and communications.
+
+	Aarohi Shah – Head of Growth
+	Focused on customer success and market expansion.
+
+	Shreya Sinha – Head of Impact
+	Leading social programs and measurement.
+
+ Board of Directors
+
+	Ravi Ramesh Machani – Managing Director
+	Ramesh Ramanna Machani – Director
+	Ajith Mathew George – Director
+
+ Security & Compliance:
+
+	ISO 27001 certified for information security management systems
+	SOC 2 Type II compliant for security, availability, and confidentiality controls
+	Data privacy and security protocols including GDPR compliance
+	Regular security audits and penetration testing
+	Secure data transmission and storage with encryption
+	Background checks and confidentiality agreements for all team members
+	Data retention and deletion policies in place
+
+ Recognition & Awards:
+
+	- 2021 Global Impact Sourcing Provider Award (IAOP & Rockefeller Foundation)
+	- Recognized globally for ethical sourcing and inclusive hiring
+	- Featured in major publications for social impact and business excellence
+	- Industry leader in impact sourcing and responsible AI data services
+
+ Why Choose IndiVillage?:
+
+	"You're not just outsourcing — you're creating impact."
+
+	- No trade-off between quality and social responsibility - deliver enterprise-grade results while supporting rural communities
+	- Fast, accurate, and scalable delivery across verticals with 24/7 support and flexible engagement models
+	- Deep domain experience in AI/ML training data with expertise in computer vision, natural language processing, and audio processing
+	- A unique blend of cost-efficiency, enterprise-grade service, and purpose-driven hiring that creates sustainable impact
+	- Proven track record with Fortune 500 companies and leading AI startups
+	- Transparent pricing with no hidden costs and flexible payment terms
+	- Dedicated project managers and quality assurance teams for every engagement
+
+
+
+
+ Technology Stack & Tools:
+
+	Data Processing: Python, R, SQL, Apache Spark, Hadoop
+	AI/ML Frameworks: TensorFlow, PyTorch, Scikit-learn, OpenCV, NLTK, spaCy
+	Cloud Platforms: AWS, Google Cloud, Microsoft Azure
+	Annotation Tools: Labelbox, Supervisely, CVAT, Prodigy, custom annotation platforms
+	Quality Assurance: Automated testing, inter-annotator agreement metrics, continuous monitoring
+	Project Management: Agile methodologies, Jira, Confluence, Slack integration
+
+ Keyword Tags:
+
+	- Use these for SEO, content marketing, or metadata:
+	#SocialEnterprise #AIData #RuralEmployment #DataAnnotation #ContentModeration
+	#WomenEmpowerment #ECommerceSupport #MachineLearning #HealthcareAI #ImpactSourcing
+	#DigitalLiteracy #UNSDGs #ISO27001 #EthicalTech #ScalableAI #InclusiveWorkforce
+	#DataProcessing #ComputerVision #NLP #SpeechRecognition #QualityAssurance #CloudComputing
+
